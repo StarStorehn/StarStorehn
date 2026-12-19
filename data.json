@@ -6,11 +6,11 @@
  "items": [
   {
    "id": 1,
-   "name": "Nike AF1 WHITE",
-   "price": 900,
-   "sizes": "35-42",
+   "name": "Tenis Urbanos Classic",
+   "price": 850,
+   "sizes": "38, 39, 40, 41, 42",
    "desc": "Cómodos para todo el día.",
-   "img": "img/1797697024313.jpg",
+   "img": "",
    "out": false
   },
   {
